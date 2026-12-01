@@ -1,0 +1,9 @@
+{
+  "trial": 5,
+  "target_seconds": 60,
+  "mode": "cuda-graph",
+  "status": "out_of_memory",
+  "stage": "Talker static KV cache allocation",
+  "allocation_requested_mib": 20,
+  "process_restarted_for_retry": true
+}

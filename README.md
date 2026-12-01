@@ -86,6 +86,7 @@ soundfile.write("reply.wav", result.samples, result.sample_rate, subtype="PCM_16
 - 18 层、22 层和 160 帧按 4 GB 调整。显存更大的显卡仍会按这些常数分配，当前数据只覆盖实测设备。
 - 本次运行仅验证 Windows 11、Python 3.12.14、PyTorch 2.4.1+cu118、Transformers 4.57.3 和 qwen-tts 0.1.1。
 - 重复录制 Talker Graph 时，进程占用的显存会增长。较长的连续请求可能需要重启进程或改用动态缓存。详见第五轮记录。
+- 内存建议至少为 16 GB，因为采用的是混合推理，所以会存在部分内存占用
 
 ## 不包含
 
